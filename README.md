@@ -16,8 +16,7 @@ I’m a B.E. CSE (AI & ML) student passionate about artificial intelligence, sof
 - **GuardianBand AI** – Wearable AI concept for emergency health monitoring.
 
 ## Connect
-- LinkedIn: www.linkedin.com/in/
-alshifha-hussain-29138a389
+- LinkedIn: https://www.linkedin.com/in/alshifha-hussain-29138a389/
 
 - Email: your.hussainalshifha@gmail.com
 - 
